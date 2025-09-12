@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Project2.Controllers.ChatBotController",
+    "Method": "GetMessages",
+    "RelativePath": "api/ChatBot/GetMessages",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Project2.Controllers.ChatBotController",
+    "Method": "SendMessage",
+    "RelativePath": "api/ChatBot/SendMessage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Project2.Controllers.ChatBotController\u002BChatRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

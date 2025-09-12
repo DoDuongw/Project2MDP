@@ -1,0 +1,66 @@
+﻿@model Project2.Models.User
+@{
+    ViewData["Title"] = "Đăng ký";
+}
+
+<div class="d-flex justify-content-center align-items-center" style="min-height: 100vh; background: linear-gradient(135deg, #ff7e5f, #feb47b);">
+    <div class="card shadow-lg p-5" style="width: 450px; border-radius: 16px; background: #fff;">
+        <h3 class="text-center mb-4 text-success fw-bold">📝 Đăng ký tài khoản</h3>
+
+        <form asp-action="dangky" method="post">
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Tên đăng nhập</label>
+                <div class="input-group">
+                    <span class="input-group-text bg-success text-white"><i class="fas fa-user"></i></span>
+                    <input asp-for="TenDangNhap" class="form-control" placeholder="Nhập tên đăng nhập" required />
+                </div>
+                <span asp-validation-for="TenDangNhap" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Mật khẩu</label>
+                <div class="input-group">
+                    <span class="input-group-text bg-success text-white"><i class="fas fa-lock"></i></span>
+                    <input asp-for="MatKhau" type="password" class="form-control" placeholder="Nhập mật khẩu" required />
+                </div>
+                <span asp-validation-for="MatKhau" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Email</label>
+                <div class="input-group">
+                    <span class="input-group-text bg-success text-white"><i class="fas fa-envelope"></i></span>
+                    <input asp-for="Email" type="email" class="form-control" placeholder="Nhập email" required />
+                </div>
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Họ tên</label>
+                <input asp-for="HoTen" class="form-control" placeholder="Nhập họ tên" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Số điện thoại</label>
+                <input asp-for="SoDienThoai" class="form-control" placeholder="Nhập số điện thoại" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Địa chỉ</label>
+                <input asp-for="DiaChi" class="form-control" placeholder="Nhập địa chỉ" />
+            </div>
+
+            <button type="submit" class="btn btn-success w-100 mt-3 fw-bold shadow-sm">Đăng ký</button>
+        </form>
+
+        <div class="mt-3 text-center">
+            <span class="text-muted">Đã có tài khoản? </span>
+            <a asp-controller="Users" asp-action="Login" class="fw-bold text-success">Đăng nhập 🔑</a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+}

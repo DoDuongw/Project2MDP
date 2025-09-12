@@ -1,0 +1,134 @@
+﻿@model IEnumerable<Project2.Models.DonHang>
+
+@{
+    ViewData["Title"] = "Danh sách đơn hàng";
+    var role = Context.Session.GetString("Role")?.ToLower();
+    var userId = Context.Session.GetInt32("UserId");
+}
+
+<div class="container py-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-primary fw-bold">
+            @if (role == "khachhang")
+            {
+                <text>Đơn hàng của bạn</text>
+            }
+            else
+            {
+                <text>Đơn hàng của khách hàng</text>
+            }
+        </h2>
+
+        @* Chỉ Admin/Manager mới thấy nút Thêm đơn hàng *@
+        @if (role == "admin" || role == "manager")
+        {
+            <a asp-action="Create" class="btn btn-success btn-lg shadow-sm">
+                <i class="bi bi-plus-circle"></i> Thêm đơn hàng
+            </a>
+        }
+    </div>
+
+    <table class="table table-bordered table-hover align-middle text-center">
+        <thead class="table-dark">
+            <tr>
+                <th>Ngày đặt</th>
+                <th>Trạng thái</th>
+                <th>Tổng tiền</th>
+                <th>Khách hàng</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model != null && Model.Any())
+            {
+                foreach (var item in Model)
+                {
+                    @* Khách hàng chỉ xem đơn của mình *@
+                    @if (role != "khachhang" || item.KhachHangId == userId)
+                    {
+                        <tr>
+                            <td>@item.NgayDatDonHang?.ToString("dd/MM/yyyy HH:mm")</td>
+                            <td>
+                                @switch (item.Status?.ToLower())
+                                {
+                                    case "pending":
+                                        <span class="badge bg-warning text-dark">Chờ xử lý</span>
+                                        ;
+                                        break;
+                                    case "confirmed":
+                                        <span class="badge bg-primary">Đã xác nhận</span>
+                                        ;
+                                        break;
+                                    case "shipped":
+                                        <span class="badge bg-info text-dark">Đang giao</span>
+                                        ;
+                                        break;
+                                    case "completed":
+                                        <span class="badge bg-success">Hoàn thành</span>
+                                        ;
+                                        break;
+                                    case "cancelled":
+                                        <span class="badge bg-danger">Hủy</span>
+                                        ;
+                                        break;
+                                    default:
+                                        <span class="badge bg-secondary">Không rõ</span>
+                                        ;
+                                        break;
+                                }
+                            </td>
+                            <td class="text-end">@item.TongTien.ToString("N0") đ</td>
+                            <td>@(item.KhachHang?.HoTen ?? "Không có")</td>
+                            <td>
+                                @* Chi tiết luôn hiển thị, khách hàng chỉ xem đơn của mình *@
+                                @if (role != "khachhang" || item.KhachHangId == userId)
+                                {
+                                    <a asp-controller="DonHangs" asp-action="Details" asp-route-id="@item.DonHangId" class="btn btn-info btn-sm mb-1">
+                                        <i class="bi bi-eye-fill"></i> Chi tiết
+                                    </a>
+                                }
+
+                                @* Admin/Manager mới có Sửa/Xóa *@
+                                @if (role == "admin" || role == "manager")
+                                {
+                                    <a asp-controller="DonHangs" asp-action="Edit" asp-route-id="@item.DonHangId" class="btn btn-warning btn-sm mb-1">
+                                        <i class="bi bi-pencil-square"></i> Sửa
+                                    </a>
+                                    <a asp-controller="DonHangs" asp-action="Delete" asp-route-id="@item.DonHangId" class="btn btn-danger btn-sm mb-1">
+                                        <i class="bi bi-trash-fill"></i> Xóa
+                                    </a>
+                                }
+                            </td>
+                        </tr>
+                    }
+                }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="5" class="text-center text-muted py-4">
+                        <i class="bi bi-bag-x fs-2"></i>
+                        <div>Chưa có đơn hàng nào</div>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<style>
+    table.table th, table.table td {
+        vertical-align: middle;
+    }
+
+    table.table tbody tr:hover {
+        background-color: #f2f2f2;
+        transition: 0.2s;
+    }
+
+    .badge {
+        font-size: 0.9rem;
+        padding: 0.5em 0.75em;
+    }
+</style>

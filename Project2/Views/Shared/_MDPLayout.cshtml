@@ -1,0 +1,310 @@
+﻿@{
+    Layout = null;
+    var userId = Context.Session.GetInt32("UserId");
+    var userName = Context.Session.GetString("UserName");
+    var role = Context.Session.GetString("Role")?.ToLower();
+    bool isAdminOrManager = role == "admin" || role == "manager";
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MDP Technology</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+
+    <style>
+        /* Navbar */
+        .navbar {
+            background-color: #ff6600 !important;
+            padding: 8px 16px;
+        }
+
+            .navbar .nav-link, .navbar-brand {
+                color: white !important;
+                font-weight: 600;
+            }
+
+                .navbar .nav-link:hover {
+                    color: #ff6600 !important;
+                    background: #fff !important;
+                    border-radius: 4px;
+                    transition: 0.3s;
+                }
+
+        #homeBanner img {
+            height: 400px;
+            object-fit: cover;
+        }
+
+        footer {
+            background: #f1f1f1;
+            padding: 20px 0;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .auth-links a {
+            color: white !important;
+            font-weight: 600;
+            margin-left: 15px;
+        }
+
+            .auth-links a:hover {
+                background: #fff !important;
+                color: #ff6600 !important;
+                padding: 6px 12px;
+                border-radius: 5px;
+            }
+
+        /* Chatbot */
+        #chatbot {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 320px;
+            max-height: 450px;
+            border: 1px solid #ccc;
+            border-radius: 50px;
+            display: flex;
+            flex-direction: column;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            z-index: 1000;
+            overflow: hidden;
+        }
+
+        #chatbot-header {
+            background: #ff6600;
+            color: white;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top-left-radius: 50px;
+            border-top-right-radius: 50px;
+        }
+
+        #chatbot-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+            background: #f9f9f9;
+            overflow: hidden;
+        }
+
+        #chatbot-messages {
+            flex: 1;
+            overflow-y: auto;
+            margin-bottom: 10px;
+        }
+
+        .msg-user, .msg-bot {
+            padding: 8px 12px;
+            margin: 5px 0;
+            border-radius: 20px;
+            max-width: 80%;
+            word-wrap: break-word;
+        }
+
+        .msg-user {
+            background: #ffecd1;
+            align-self: flex-end;
+        }
+
+        .msg-bot {
+            background: #fff;
+            border: 1px solid #ccc;
+            align-self: flex-start;
+        }
+
+        #chatbot-input {
+            flex: 1;
+            padding: 5px 10px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+        }
+
+        #chatbot-send {
+            padding: 5px 12px;
+            margin-left: 5px;
+            border-radius: 20px;
+            background: #ff6600;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+            #chatbot-send:hover {
+                background: #e65c00;
+            }
+
+        #chatbot-close {
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        #chatbot-input-container {
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold fs-4" asp-controller="MDPHome" asp-action="MDPIndex">MDP Tech</a>
+                <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" asp-controller="MDPHome" asp-action="MDPIndex">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="SanPhams" asp-action="Index">Sản phẩm</a></li>
+
+                        @if (userId != null)
+                        {
+                            @* Admin/Manager *@
+                            if (isAdminOrManager)
+                            {
+                                <li class="nav-item"><a class="nav-link" asp-controller="Users" asp-action="Index">User</a></li>
+                                <li class="nav-item"><a class="nav-link" asp-controller="DonHangs" asp-action="Index"><i class="fas fa-file-alt"></i> Đơn Hàng</a></li>
+                                <li class="nav-item"><a class="nav-link" asp-controller="ChiTietDonHangs" asp-action="Index"><i class="fas fa-box"></i> Chi tiết hàng hóa</a></li>
+                            }
+                            else if (role == "khachhang")
+                            {
+                                <li class="nav-item"><a class="nav-link" asp-controller="DonHangs" asp-action="Index"><i class="fas fa-file-alt"></i> Đơn Hàng của tôi</a></li>
+                            }
+                        }
+                    </ul>
+
+                    <form class="d-flex search-box" method="get" asp-controller="SanPhams" asp-action="Index">
+                        <input class="form-control me-2" type="search" name="searchString" placeholder="Tìm kiếm sản phẩm..." />
+                        <button class="btn" type="submit"><i class="fas fa-search"></i></button>
+                    </form>
+
+                    <div class="auth-links ms-3">
+                        @if (userId != null)
+                        {
+                            <span class="text-white me-3">👤 Xin chào: @userName</span>
+                            <a asp-controller="Users" asp-action="Logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                        }
+                        else
+                        {
+                            <a asp-controller="Users" asp-action="Login"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <div id="homeBanner" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1330">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://www.gigahertz.com.ph/cdn/shop/collections/razer-829746.jpg?v=1729559991" class="d-block w-100" alt="Banner 1">
+            </div>
+            <div class="carousel-item">
+                <img src="https://media.emaxme.com/i/emax/Web_SteelSeries_PrimaryBanner_2_01Feb24?$banimg-d-rb$&$quality-standard$&fmt=auto" class="d-block w-100" alt="Banner 2">
+            </div>
+            <div class="carousel-item">
+                <img src="https://i.redd.it/isan64xqsmx71.png" class="d-block w-100" alt="Banner 3">
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Body -->
+    <div class="container mt-2">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="mb-0">&copy; 2025 - Project2. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div id="chatbot">
+        <div id="chatbot-header">💬 Chat với MDP <span id="chatbot-close">&times;</span></div>
+        <div id="chatbot-body">
+            <div id="chatbot-messages"></div>
+            <div id="chatbot-input-container">
+                <input type="text" id="chatbot-input" placeholder="Nhập tin nhắn..." />
+                <button id="chatbot-send"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            const chatbot = $("#chatbot");
+            $("#chatbot-close").click(function(){ chatbot.toggle(); });
+
+            async function loadHistory(){
+                try {
+                    const res = await fetch("/ChatSupports/History");
+                    if(res.status === 200){
+                        const data = await res.json();
+                        $("#chatbot-messages").empty();
+                        data.forEach(m => {
+                            let cls = m.senderId ? "msg-user" : "msg-bot";
+                            $("#chatbot-messages").append('<div class="'+cls+'"><span>'+m.tinNhan+'</span></div>');
+                        });
+                        $("#chatbot-messages").scrollTop($("#chatbot-messages")[0].scrollHeight);
+                    }
+                } catch(err){}
+            }
+
+            async function sendMessage(msg){
+                if(!msg) return;
+                $("#chatbot-messages").append('<div class="msg-user"><span>'+msg+'</span></div>');
+                $("#chatbot-input").val("");
+                $("#chatbot-messages").scrollTop($("#chatbot-messages")[0].scrollHeight);
+
+                try {
+                    const res = await fetch("/ChatSupports/SendMessage", {
+                        method:"POST",
+                        headers: {"Content-Type":"application/json"},
+                        body: JSON.stringify({ message: msg })
+                    });
+                    if(res.status === 401){
+                        $("#chatbot-messages").append('<div class="msg-bot"><span>Bạn cần đăng nhập để chat!</span></div>');
+                        return;
+                    }
+                    const data = await res.json();
+                    $("#chatbot-messages").append('<div class="msg-bot"><span>'+data.reply+'</span></div>');
+                    $("#chatbot-messages").scrollTop($("#chatbot-messages")[0].scrollHeight);
+                } catch(err){
+                    $("#chatbot-messages").append('<div class="msg-bot"><span>Lỗi server!</span></div>');
+                }
+            }
+
+            $("#chatbot-send").click(function(){
+                let msg = $("#chatbot-input").val().trim();
+                sendMessage(msg);
+            });
+
+            $("#chatbot-input").keypress(function(e){
+                if(e.which === 13){ $("#chatbot-send").click(); }
+            });
+
+            loadHistory();
+        });
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

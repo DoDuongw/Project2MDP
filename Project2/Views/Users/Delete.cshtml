@@ -1,0 +1,15 @@
+﻿@model Project2.Models.User
+
+@{
+    ViewData["Title"] = "Xóa User";
+}
+
+<h2>Xóa User</h2>
+
+<p>Bạn có chắc chắn muốn xóa user <strong>@Model.HoTen ?? @Model.TenDangNhap</strong> không?</p>
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="UserId" />
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>

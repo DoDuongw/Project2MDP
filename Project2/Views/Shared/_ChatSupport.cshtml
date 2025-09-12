@@ -1,0 +1,148 @@
+﻿<!-- Nút chat nổi -->
+<div class="chat-support" id="chatSupport">
+    <div class="chat-icon">💬</div>
+    <span class="chat-text">Bạn cần hỗ trợ?</span>
+</div>
+
+<!-- Khung chat -->
+<div class="chat-box" id="chatBox">
+    <div class="chat-header">
+        Hỗ trợ khách hàng
+        <span class="close-btn" id="closeChat">&times;</span>
+    </div>
+    <div class="chat-body">
+        <p><b>Bot:</b> Xin chào! Bạn cần hỗ trợ gì không?</p>
+    </div>
+    <div class="chat-footer">
+        <input type="text" placeholder="Nhập tin nhắn..." id="chatInput">
+        <button id="sendBtn">Gửi</button>
+    </div>
+</div>
+
+@section SupportChatCss {
+    <style>
+        .chat-support {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            z-index: 1000;
+        }
+
+        .chat-icon {
+            width: 60px;
+            height: 60px;
+            background: #ffcc66;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .chat-text {
+            margin-left: 10px;
+            background: white;
+            border: 1px solid #007bff;
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-size: 14px;
+        }
+
+        .chat-box {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 300px;
+            height: 400px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            z-index: 1001;
+        }
+
+        .chat-header {
+            background: #007bff;
+            color: white;
+            padding: 10px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-body {
+            flex: 1;
+            padding: 10px;
+            overflow-y: auto;
+            font-size: 14px;
+        }
+
+        .chat-footer {
+            display: flex;
+            border-top: 1px solid #ddd;
+        }
+
+            .chat-footer input {
+                flex: 1;
+                border: none;
+                padding: 10px;
+                outline: none;
+            }
+
+            .chat-footer button {
+                background: #007bff;
+                color: white;
+                border: none;
+                padding: 10px;
+                cursor: pointer;
+            }
+
+        .close-btn {
+            cursor: pointer;
+            font-size: 18px;
+        }
+    </style>
+}
+
+@section SupportChatJs {
+    <script>
+        const chatSupport = document.getElementById("chatSupport");
+        const chatBox = document.getElementById("chatBox");
+        const closeChat = document.getElementById("closeChat");
+        const sendBtn = document.getElementById("sendBtn");
+        const chatInput = document.getElementById("chatInput");
+        const chatBody = document.querySelector(".chat-body");
+
+        chatSupport.addEventListener("click", () => {
+            chatBox.style.display = "flex";
+        });
+
+        closeChat.addEventListener("click", () => {
+            chatBox.style.display = "none";
+        });
+
+        sendBtn.addEventListener("click", () => {
+            let msg = chatInput.value.trim();
+            if (msg) {
+                let userMsg = document.createElement("p");
+                userMsg.innerHTML = "<b>Bạn:</b> " + msg;
+                chatBody.appendChild(userMsg);
+                chatInput.value = "";
+
+                setTimeout(() => {
+                    let botMsg = document.createElement("p");
+                    botMsg.innerHTML = "<b>Bot:</b> Cảm ơn bạn đã nhắn! Mình sẽ hỗ trợ sớm.";
+                    chatBody.appendChild(botMsg);
+                    chatBody.scrollTop = chatBody.scrollHeight;
+                }, 1000);
+            }
+        });
+    </script>
+}

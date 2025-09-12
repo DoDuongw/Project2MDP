@@ -1,0 +1,51 @@
+﻿@model Project2.Models.DonHang
+
+<h2>Xác nhận đơn hàng</h2>
+
+<form asp-action="Create" method="post">
+    @if (ViewData["SanPhamId"] != null)
+    {
+        <!-- Khách hàng: chỉ cần hidden -->
+        <input type="hidden" name="KhachHangId" value="@Model.KhachHangId" />
+        <input type="hidden" name="SanPhamId" value="@ViewData["SanPhamId"]" />
+        <input type="hidden" name="SoLuong" value="1" />
+
+        <div class="mb-3">
+            <label>Sản phẩm</label>
+            <input type="text" class="form-control" value="@ViewData["TenSanPham"]" readonly />
+        </div>
+        <div class="mb-3">
+            <label>Giá</label>
+            <input type="text" class="form-control" value="@String.Format("{0:N0}", ViewData["Gia"]) + " ₫"" readonly />
+        </div>
+    }
+    else
+    {
+        <!-- Admin / Manager: chọn khách hàng + sản phẩm + số lượng -->
+        <div class="mb-3">
+            <label>Khách hàng</label>
+            <select class="form-select" name="KhachHangId" required>
+                @foreach (var u in (SelectList)ViewData["KhachHangList"])
+                {
+                    <option value="@u.Value">@u.Text</option>
+                }
+            </select>
+        </div>
+        <div class="mb-3">
+            <label>Sản phẩm</label>
+            <select class="form-select" name="SanPhamId" required>
+                @foreach (var p in (SelectList)ViewData["SanPhamList"])
+                {
+                    <option value="@p.Value">@p.Text</option>
+                }
+            </select>
+        </div>
+        <div class="mb-3">
+            <label>Số lượng</label>
+            <input type="number" class="form-control" name="SoLuong" value="1" min="1" required />
+        </div>
+    }
+
+    <button type="submit" class="btn btn-success">Xác nhận đặt hàng</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>

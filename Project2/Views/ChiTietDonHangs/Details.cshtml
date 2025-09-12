@@ -1,0 +1,67 @@
+﻿@model Project2.Models.ChiTietDonHang
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm trong đơn hàng";
+}
+
+<div class="container py-5">
+    <h2 class="text-center text-primary fw-bold mb-4">📦 Chi tiết sản phẩm trong đơn hàng</h2>
+
+    <div class="card shadow-lg rounded-4">
+        <div class="card-header bg-info text-white fw-semibold">
+            Thông tin sản phẩm
+        </div>
+        <div class="card-body">
+            <dl class="row mb-0">
+                <dt class="col-sm-4 fw-bold">Số lượng</dt>
+                <dd class="col-sm-8">@Model.SoLuong</dd>
+
+                <dt class="col-sm-4 fw-bold">Giá</dt>
+                <dd class="col-sm-8 text-success fw-bold">@Model.Gia.ToString("N0") đ</dd>
+
+                <dt class="col-sm-4 fw-bold">Đơn hàng</dt>
+                <dd class="col-sm-8">@Model.DonHang?.DonHangId ?? "Không có"</dd>
+
+                <dt class="col-sm-4 fw-bold">Sản phẩm</dt>
+                <dd class="col-sm-8">@Model.SanPham?.TenSanPham ?? "Không có"</dd>
+
+                @* Nếu có hình ảnh sản phẩm *@
+                @if (!string.IsNullOrEmpty(Model.SanPham?.Anh))
+                {
+                    <dt class="col-sm-4 fw-bold">Hình ảnh</dt>
+                    <dd class="col-sm-8">
+                        <img src="@Model.SanPham.Anh" alt="@Model.SanPham.TenSanPham" class="img-fluid rounded shadow-sm" style="max-height:200px; object-fit:cover;" />
+                    </dd>
+                }
+            </dl>
+        </div>
+    </div>
+
+    <div class="mt-4 d-flex gap-2 justify-content-center">
+        <a asp-action="Edit" asp-route-id="@Model.ChiTietDonHangId" class="btn btn-warning btn-lg shadow-sm">
+            <i class="bi bi-pencil-square"></i> Chỉnh sửa
+        </a>
+        <a asp-action="Index" class="btn btn-secondary btn-lg shadow-sm">
+            <i class="bi bi-arrow-left"></i> Quay lại danh sách
+        </a>
+    </div>
+</div>
+
+<style>
+    dt {
+        font-size: 1rem;
+    }
+
+    dd {
+        font-size: 1rem;
+    }
+
+    .card-header {
+        font-size: 1.1rem;
+    }
+
+    .btn:hover {
+        transform: scale(1.03);
+        transition: all 0.2s ease-in-out;
+    }
+</style>

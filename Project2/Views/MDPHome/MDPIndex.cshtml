@@ -1,0 +1,69 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-2 fw-bold">Welcome To MDP Tech</h2>
+    <h4 class="text-center text-muted mb-4">New Big Gear 2025</h4>
+
+    <div class="row g-4">
+        <!-- Sản phẩm 1 -->
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100 border-0 rounded-4 hover-scale">
+                <img src="https://hanoicomputercdn.com/media/lib/28-06-2025/man-hinh-ultragear-34gx90sa-w-1.jpg"
+                     class="card-img-top rounded-top-4"
+                     alt="Sản phẩm 1"
+                     style="height:250px; object-fit:cover;">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Sản phẩm 1</h5>
+                    <p class="card-text text-muted mb-3">LG UltraGear 34GX90SA-W</p>
+                    <a asp-controller="MDPHome" asp-action="MDPDetails" asp-route-id="1"
+                       class="btn btn-primary px-4 fw-bold">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sản phẩm 2 -->
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100 border-0 rounded-4 hover-scale">
+                <img src="https://salt.tikicdn.com/cache/750x750/ts/product/75/50/0d/bfd3b600b913d3041bad2fda2fef0440.jpg.webp"
+                     class="card-img-top rounded-top-4"
+                     alt="Sản phẩm 2"
+                     style="height:250px; object-fit:cover;">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Sản phẩm 2</h5>
+                    <p class="card-text text-muted mb-3">Bàn phím gaming</p>
+                    <a asp-controller="MDPHome" asp-action="MDPDetails" asp-route-id="2"
+                       class="btn btn-primary px-4 fw-bold">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sản phẩm 3 -->
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100 border-0 rounded-4 hover-scale">
+                <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/c/h/chuot-khong-day-logitech-mx-master-3-1_2_1.png"
+                     class="card-img-top rounded-top-4"
+                     alt="Sản phẩm 3"
+                     style="height:250px; object-fit:cover;">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Sản phẩm 3</h5>
+                    <p class="card-text text-muted mb-3">Chuột không dây Logitech MX Master 3</p>
+                    <a asp-controller="MDPHome" asp-action="MDPDetails" asp-route-id="3"
+                       class="btn btn-primary px-4 fw-bold">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-scale {
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+        .hover-scale:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+        }
+</style>

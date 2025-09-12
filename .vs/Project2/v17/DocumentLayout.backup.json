@@ -1,0 +1,439 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project2\\Project2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\donhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\donhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\chitietdonhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\chitietdonhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\sanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\sanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\chitietdonhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\chitietdonhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\shared\\_mdplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\_mdplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\donhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\donhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\users\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\users\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\controllers\\donhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\controllers\\donhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\donhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\donhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\mdphome\\mdpindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\mdphome\\mdpindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\mdphome\\mdpabout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\mdphome\\mdpabout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\models\\chatsupport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\models\\chatsupport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\models\\project2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\models\\project2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\shared\\_chatsupport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\_chatsupport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|d:\\project2\\project2\\project2\\views\\chitietdonhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A40A0D2-CF57-4266-B5CA-EF15C960120E}|Project2\\Project2.csproj|solutionrelative:project2\\views\\chitietdonhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\ChiTietDonHangs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\ChiTietDonHangs\\Index.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\ChiTietDonHangs\\Index.cshtml",
+              "RelativeToolTip": "Project2\\Views\\ChiTietDonHangs\\Index.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T22:39:35.47Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_MDPLayout.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\Shared\\_MDPLayout.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\_MDPLayout.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\Shared\\_MDPLayout.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\_MDPLayout.cshtml",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAYwC4BAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T23:40:45.746Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\ChiTietDonHangs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\ChiTietDonHangs\\Edit.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\ChiTietDonHangs\\Edit.cshtml",
+              "RelativeToolTip": "Project2\\Views\\ChiTietDonHangs\\Edit.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAUwFgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T03:07:47.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\DonHangs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\DonHangs\\Edit.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\DonHangs\\Edit.cshtml",
+              "RelativeToolTip": "Project2\\Views\\DonHangs\\Edit.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwCgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T03:07:58.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\ChiTietDonHangs\\Details.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\ChiTietDonHangs\\Details.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\ChiTietDonHangs\\Details.cshtml",
+              "RelativeToolTip": "Project2\\Views\\ChiTietDonHangs\\Details.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T03:04:02.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\DonHangs\\Details.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\DonHangs\\Details.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\DonHangs\\Details.cshtml",
+              "RelativeToolTip": "Project2\\Views\\DonHangs\\Details.cshtml",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAQwG8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:34:02.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MDPIndex.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\MDPHome\\MDPIndex.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\MDPHome\\MDPIndex.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\MDPHome\\MDPIndex.cshtml",
+              "RelativeToolTip": "Project2\\Views\\MDPHome\\MDPIndex.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:03:44.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MDPAbout.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\MDPHome\\MDPAbout.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\MDPHome\\MDPAbout.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\MDPHome\\MDPAbout.cshtml",
+              "RelativeToolTip": "Project2\\Views\\MDPHome\\MDPAbout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:03:43.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\SanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\SanPhams\\Index.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\SanPhams\\Index.cshtml",
+              "RelativeToolTip": "Project2\\Views\\SanPhams\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:03:08.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Project2\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:02:56.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\SanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\SanPhams\\Details.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\SanPhams\\Details.cshtml",
+              "RelativeToolTip": "Project2\\Views\\SanPhams\\Details.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwC8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T01:48:03.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\SanPhams\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\SanPhams\\Edit.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\SanPhams\\Edit.cshtml",
+              "RelativeToolTip": "Project2\\Views\\SanPhams\\Edit.cshtml",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAcwGIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T03:01:16.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonHangsController.cs",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Controllers\\DonHangsController.cs",
+              "RelativeDocumentMoniker": "Project2\\Controllers\\DonHangsController.cs",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Controllers\\DonHangsController.cs",
+              "RelativeToolTip": "Project2\\Controllers\\DonHangsController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAiwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:36:51.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\Users\\login.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Users\\login.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\Users\\login.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Users\\login.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwCcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:48:45.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dangky.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\Users\\dangky.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Users\\dangky.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\Users\\dangky.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Users\\dangky.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDkAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:49:20.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\DonHangs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\DonHangs\\Index.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\DonHangs\\Index.cshtml",
+              "RelativeToolTip": "Project2\\Views\\DonHangs\\Index.cshtml",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAwHcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:34:10.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ChatSupport.cs",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Models\\ChatSupport.cs",
+              "RelativeDocumentMoniker": "Project2\\Models\\ChatSupport.cs",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Models\\ChatSupport.cs",
+              "RelativeToolTip": "Project2\\Models\\ChatSupport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:02:50.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Project2\\Models\\SanPham.cs",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Models\\SanPham.cs",
+              "RelativeToolTip": "Project2\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:02:48.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Project2\\Models\\User.cs",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Models\\User.cs",
+              "RelativeToolTip": "Project2\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:02:47.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\appsettings.json",
+              "RelativeDocumentMoniker": "Project2\\appsettings.json",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\appsettings.json",
+              "RelativeToolTip": "Project2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T02:02:35.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Project2Context.cs",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Models\\Project2Context.cs",
+              "RelativeDocumentMoniker": "Project2\\Models\\Project2Context.cs",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Models\\Project2Context.cs",
+              "RelativeToolTip": "Project2\\Models\\Project2Context.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:02:20.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:01:56.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Project2\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:01:41.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Program.cs",
+              "RelativeDocumentMoniker": "Project2\\Program.cs",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Program.cs",
+              "RelativeToolTip": "Project2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:01:37.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T02:01:53.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ChatSupport.cshtml",
+              "DocumentMoniker": "D:\\project2\\Project2\\Project2\\Views\\Shared\\_ChatSupport.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\_ChatSupport.cshtml",
+              "ToolTip": "D:\\project2\\Project2\\Project2\\Views\\Shared\\_ChatSupport.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\_ChatSupport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T01:59:16.395Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

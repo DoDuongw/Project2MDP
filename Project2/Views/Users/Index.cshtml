@@ -1,0 +1,145 @@
+﻿@model IEnumerable<Project2.Models.User>
+
+@{
+    ViewData["Title"] = "Danh sách User";
+}
+
+<div class="container py-4">
+
+    <h2 class="mb-4 text-primary fw-bold">Danh sách User</h2>
+
+    <!-- Thông báo -->
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="bi bi-exclamation-triangle-fill"></i> @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="bi bi-check-circle-fill"></i> @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <!-- Nút tạo mới -->
+    <div class="mb-3 text-end">
+        <a asp-action="Create" class="btn btn-success d-flex align-items-center gap-2 justify-content-center">
+            <i class="bi bi-person-plus-fill fs-5"></i> Tạo User
+        </a>
+    </div>
+
+    <!-- Bảng danh sách trong card -->
+    <div class="card shadow-sm">
+        <div class="card-body p-0">
+            <table class="table table-striped table-hover align-middle mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th>#</th>
+                        <th>Avatar</th>
+                        <th>Tên đăng nhập</th>
+                        <th>Họ tên</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Trạng thái</th>
+                        <th>Ngày tạo</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        foreach (var user in Model)
+                        {
+                            <tr>
+                                <td>@user.UserId</td>
+                                <td>
+                                    <img src="~/images/default-avatar.png" alt="Avatar" class="rounded-circle" style="width:35px; height:35px;" />
+                                </td>
+                                <td>@user.TenDangNhap</td>
+                                <td>@user.HoTen</td>
+                                <td>@user.Email</td>
+                                <td>
+                                    <span class="badge @(user.Role == "admin" ? "bg-danger" : user.Role == "manager" ? "bg-warning text-dark" : "bg-info text-dark")">
+                                        @user.Role
+                                    </span>
+                                </td>
+                                <td>
+                                    @{
+                                        string statusBadge = "<span class='badge bg-secondary'>-</span>";
+                                        var trangThaiProp = user.GetType().GetProperty("TrangThai");
+                                        var isActiveProp = user.GetType().GetProperty("IsActive");
+
+                                        if (trangThaiProp != null)
+                                        {
+                                            var val = trangThaiProp.GetValue(user)?.ToString();
+                                            statusBadge = val == "1"
+                                            ? "<span class='badge bg-success'>Active</span>"
+                                            : "<span class='badge bg-secondary'>Inactive</span>";
+                                        }
+                                        else if (isActiveProp != null)
+                                        {
+                                            var val = isActiveProp.GetValue(user) as bool?;
+                                            statusBadge = val == true
+                                            ? "<span class='badge bg-success'>Active</span>"
+                                            : "<span class='badge bg-secondary'>Inactive</span>";
+                                        }
+                                    }
+                                    @Html.Raw(statusBadge)
+                                </td>
+                                <td>@(user.CreatedAt.HasValue ? user.CreatedAt.Value.ToString("dd/MM/yyyy") : "-")</td>
+                                <td class="d-flex gap-1 flex-wrap">
+
+                                    <!-- Xem chi tiết -->
+                                    <a asp-action="Details" asp-route-id="@user.UserId"
+                                       class="btn btn-info btn-sm d-flex align-items-center gap-1"
+                                       data-bs-toggle="tooltip" data-bs-placement="top" title="Xem chi tiết">
+                                        <i class="bi bi-eye-fill"></i>
+                                    </a>
+
+                                    <!-- Sửa -->
+                                    <a asp-action="Edit" asp-route-id="@user.UserId"
+                                       class="btn btn-warning btn-sm d-flex align-items-center gap-1"
+                                       data-bs-toggle="tooltip" data-bs-placement="top" title="Sửa thông tin">
+                                        <i class="bi bi-pencil-square"></i>
+                                    </a>
+
+                                    <!-- Xóa -->
+                                    <form asp-action="DeleteConfirmed" method="post" style="display:inline">
+                                        <input type="hidden" name="id" value="@user.UserId" />
+                                        <button type="submit" class="btn btn-danger btn-sm d-flex align-items-center gap-1"
+                                                onclick="return confirm('Bạn có chắc muốn xóa user này?');"
+                                                data-bs-toggle="tooltip" data-bs-placement="top" title="Xóa user">
+                                            <i class="bi bi-trash-fill"></i>
+                                        </button>
+                                    </form>
+
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="9" class="text-center text-muted py-3">
+                                <i class="bi bi-person-x-fill"></i> Chưa có user nào
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Enable Bootstrap tooltips
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+    </script>
+}
